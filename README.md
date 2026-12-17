@@ -12,6 +12,8 @@ Photon asks for these settings when you deploy. You can change them later in you
 
 If you leave `OPENROUTER_API_KEY` blank on Vercel, Faraway uses your team's AI Gateway for the traveler's texts. The team needs a [valid payment method](https://vercel.com/docs/ai-gateway/getting-started) even for free credits. On Railway or locally, provide an OpenRouter or AI Gateway key.
 
+If neither key is set on Railway, the agent stays online and replies with a setup reminder. Add `OPENROUTER_API_KEY` or `AI_GATEWAY_API_KEY` in the Railway service variables and redeploy.
+
 | Variable | What it does |
 | --- | --- |
 | `WORLD` | Where trips take place: a real country, an invented realm, or the world of a book, game or show you love, in your own words (up to 4,096 characters). Empty means every trip invents a new world. Players can also ask for a world in chat before a trip. |
